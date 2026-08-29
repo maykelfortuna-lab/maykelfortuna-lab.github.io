@@ -4,19 +4,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Michael A. Fortuna | Portfolio</title>
+
+    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
     <!-- Navigation -->
     <header>
         <nav class="navbar">
-            <div class="logo">Michael<span>.</span></div>
+            <h2 class="logo">Michael<span>.</span></h2>
 
-            <ul class="nav-links" id="navLinks">
+            <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
+                <li><a href="#about">About Me</a></li>
                 <li><a href="#hobbies">Hobbies</a></li>
                 <li><a href="#education">Education</a></li>
                 <li><a href="#skills">Skills</a></li>
@@ -24,59 +25,52 @@
                 <li><a href="#contact">Contact</a></li>
             </ul>
 
-            <button class="menu-btn" id="menuBtn">☰</button>
+            <button class="menu-btn" onclick="toggleMenu()">☰</button>
         </nav>
     </header>
 
     <!-- Home -->
     <section id="home" class="hero">
-        <div class="hero-text">
+        <div class="hero-content">
             <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
             <h1>Hi, I'm <span>Michael A. Fortuna</span></h1>
+
             <h2>Computer Science Student</h2>
+
             <p>
-                I am a Bachelor of Science in Computer Science student
-                interested in programming, technology, and creating useful applications.
+                Welcome to my personal portfolio. I am a Computer Science
+                student interested in technology, programming, and creating
+                useful applications.
             </p>
 
-            <div class="hero-buttons">
-                <a href="#about" class="btn">About Me</a>
-                <a href="#contact" class="btn outline">Contact Me</a>
-            </div>
-        </div>
-
-        <div class="profile-container">
-            <div class="profile-placeholder">
-                <span>YOUR<br>PHOTO</span>
-            </div>
+            <a href="#about" class="btn">Learn More</a>
         </div>
     </section>
 
-    <!-- About -->
+    <!-- About Me -->
     <section id="about" class="section">
-        <div class="section-title">
-            <p>GET TO KNOW ME</p>
-            <h2>About <span>Me</span></h2>
-        </div>
+        <h2 class="section-title">About <span>Me</span></h2>
 
-        <div class="about-content">
+        <div class="about-container">
             <div class="about-card">
                 <h3>Michael A. Fortuna</h3>
-                <p><strong>Program:</strong> Bachelor of Science in Computer Science</p>
-                <p>
-                    I am a Computer Science student who is passionate about
-                    learning programming and developing my technical skills.
-                    My goal is to become a skilled IT professional and create
-                    useful software and applications that can help people.
-                </p>
-            </div>
 
-            <div class="goal-card">
-                <h3>Career Goals</h3>
+                <p><strong>Program:</strong> Bachelor of Science in Computer Science</p>
+
                 <p>
-                    My career goal is to become a successful software developer
-                    and continuously improve my knowledge in programming,
-                    technology, and application development.
+                    <strong>Introduction:</strong>
+                    I am Michael A. Fortuna, a Computer Science student who is
+                    passionate about learning technology and programming.
+                    I enjoy exploring new ideas and improving my skills in
+                    computer science.
+                </p>
+
+                <p>
+                    <strong>Career Goals:</strong>
+                    My goal is to become a skilled IT professional and
+                    programmer. I want to develop useful applications that
+                    can help people and solve real-world problems.
                 </p>
             </div>
         </div>
@@ -84,75 +78,72 @@
 
     <!-- Hobbies -->
     <section id="hobbies" class="section dark-section">
-        <div class="section-title">
-            <p>WHAT I ENJOY</p>
-            <h2>My <span>Hobbies</span></h2>
-        </div>
+        <h2 class="section-title">My <span>Hobbies</span></h2>
 
         <div class="cards">
+
             <div class="card">
-                <div class="card-icon">🎮</div>
-                <h3>Online Gaming</h3>
+                <div class="icon">🎮</div>
+                <h3>Playing Online Games</h3>
                 <p>
                     I enjoy playing online games during my free time.
-                    Gaming helps me relax, have fun, and connect with other people.
+                    Gaming helps me relax and improve my teamwork and
+                    problem-solving skills.
                 </p>
             </div>
 
             <div class="card">
-                <div class="card-icon">🏀</div>
-                <h3>Basketball</h3>
+                <div class="icon">🏀</div>
+                <h3>Playing Basketball</h3>
                 <p>
-                    Playing basketball is one of my favorite activities.
-                    It keeps me active and helps develop teamwork and discipline.
+                    Basketball is one of my favorite activities.
+                    I enjoy playing with friends and staying active.
                 </p>
             </div>
+
         </div>
     </section>
 
-    <!-- Education -->
+    <!-- Educational Background -->
     <section id="education" class="section">
-        <div class="section-title">
-            <p>MY ACADEMIC JOURNEY</p>
-            <h2>Educational <span>Background</span></h2>
-        </div>
+        <h2 class="section-title">Educational <span>Background</span></h2>
 
         <div class="timeline">
 
             <div class="timeline-item">
                 <div class="year">2016 - 2017</div>
-                <div class="timeline-content">
+                <div class="education-card">
                     <h3>Elementary</h3>
-                    <h4>Malayep Elementary School</h4>
-                    <p>School Year 2016-2017</p>
+                    <p>Malayep Elementary School</p>
+                    <p>School Year: 2016-2017</p>
                 </div>
             </div>
 
             <div class="timeline-item">
                 <div class="year">2021 - 2022</div>
-                <div class="timeline-content">
+                <div class="education-card">
                     <h3>Junior High School</h3>
-                    <h4>Corazon C. Aquino High School</h4>
-                    <p>School Year 2021-2022</p>
+                    <p>Corazon C. Aquino High School</p>
+                    <p>School Year: 2021-2022</p>
                 </div>
             </div>
 
             <div class="timeline-item">
                 <div class="year">2022 - 2023</div>
-                <div class="timeline-content">
+                <div class="education-card">
                     <h3>Senior High School</h3>
-                    <h4>Rafaelites Academy</h4>
-                    <p>School Year 2022-2023</p>
+                    <p>Rafaelites Academy</p>
+                    <p>School Year: 2022-2023</p>
                 </div>
             </div>
 
             <div class="timeline-item">
                 <div class="year">2023 - Present</div>
-                <div class="timeline-content">
+                <div class="education-card">
                     <h3>Tertiary</h3>
-                    <h4>St. Rose College Educational Foundation, Inc.</h4>
+                    <p>St. Rose College Educational Foundation, Inc.</p>
                     <p>Bachelor of Science in Computer Science</p>
-                    <p>School Year 2023-Present</p>
+                    <p>School Year: 2023-Present</p>
                 </div>
             </div>
 
@@ -161,10 +152,7 @@
 
     <!-- Skills -->
     <section id="skills" class="section dark-section">
-        <div class="section-title">
-            <p>WHAT I CAN DO</p>
-            <h2>Programming <span>Skills</span></h2>
-        </div>
+        <h2 class="section-title">Programming <span>Skills</span></h2>
 
         <div class="skills-container">
 
@@ -181,7 +169,7 @@
             <div class="skill">
                 <div class="skill-info">
                     <span>CSS</span>
-                    <span>75%</span>
+                    <span>70%</span>
                 </div>
                 <div class="progress">
                     <div class="progress-bar css"></div>
@@ -191,7 +179,7 @@
             <div class="skill">
                 <div class="skill-info">
                     <span>JavaScript</span>
-                    <span>65%</span>
+                    <span>60%</span>
                 </div>
                 <div class="progress">
                     <div class="progress-bar javascript"></div>
@@ -213,58 +201,76 @@
 
     <!-- Projects -->
     <section id="projects" class="section">
-        <div class="section-title">
-            <p>MY WORK</p>
-            <h2>My <span>Project</span></h2>
-        </div>
+        <h2 class="section-title">My <span>Project</span></h2>
 
-        <div class="project-card">
-            <div class="project-icon">💡</div>
+        <div class="project-container">
 
-            <div class="project-info">
-                <h3>Useful App</h3>
+            <div class="project-card">
+                <div class="project-icon">💻</div>
+
+                <h3>Useful Simple App</h3>
+
                 <p>
-                    A project focused on creating a useful application that
-                    can help users with everyday tasks. This project allows
-                    me to apply my programming knowledge and improve my
-                    problem-solving skills.
+                    A simple application designed to be useful in everyday
+                    activities. This project demonstrates my ability to use
+                    programming concepts to create a basic and practical
+                    application.
                 </p>
 
                 <div class="project-tags">
                     <span>Programming</span>
                     <span>Application</span>
-                    <span>Problem Solving</span>
+                    <span>Student Project</span>
                 </div>
             </div>
+
         </div>
     </section>
 
     <!-- Contact -->
     <section id="contact" class="section dark-section">
-        <div class="section-title">
-            <p>LET'S CONNECT</p>
-            <h2>Contact <span>Me</span></h2>
-        </div>
+        <h2 class="section-title">Contact <span>Me</span></h2>
 
         <div class="contact-container">
 
             <div class="contact-info">
                 <h3>Get In Touch</h3>
+
                 <p>
-                    Feel free to contact me if you want to know more about
-                    me, my projects, or my work.
+                    If you would like to contact me, feel free to send me
+                    a message using the form.
                 </p>
 
-                <p>📧 <strong>Email:</strong> your-email@example.com</p>
-                <p>📱 <strong>Phone:</strong> +63 XXX XXX XXXX</p>
-                <p>📍 <strong>Location:</strong> Philippines</p>
+                <p>📧 Email: your-email@example.com</p>
+                <p>📱 Phone: Your Phone Number</p>
+                <p>📍 Location: Philippines</p>
             </div>
 
             <form id="contactForm">
-                <input type="text" id="name" placeholder="Your Name" required>
-                <input type="email" id="email" placeholder="Your Email" required>
-                <textarea id="message" rows="6" placeholder="Your Message" required></textarea>
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Your Name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Your Email"
+                    required
+                >
+
+                <textarea
+                    id="message"
+                    rows="6"
+                    placeholder="Your Message"
+                    required
+                ></textarea>
+
                 <button type="submit" class="btn">Send Message</button>
+
             </form>
 
         </div>
@@ -272,10 +278,13 @@
 
     <!-- Footer -->
     <footer>
-        <p>© 2026 Michael A. Fortuna. All Rights Reserved.</p>
+        <p>
+            © 2026 Michael A. Fortuna. All Rights Reserved.
+        </p>
     </footer>
 
+    <!-- JavaScript -->
     <script src="script.js"></script>
+
 </body>
 </html>
-
