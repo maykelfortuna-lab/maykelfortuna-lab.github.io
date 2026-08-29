@@ -1,46 +1,54 @@
-// ==============================
-// MOBILE MENU
-// ==============================
+/* =========================================
+   MOBILE NAVIGATION
+========================================= */
 
-function toggleMenu() {
-    const navLinks = document.querySelector(".nav-links");
+const menuButton = document.getElementById("menuButton");
+
+const navLinks = document.getElementById("navLinks");
+
+
+/* Open and close menu */
+
+menuButton.addEventListener("click", function () {
 
     navLinks.classList.toggle("active");
-}
+
+});
 
 
-// Close mobile menu when a link is clicked
+/* =========================================
+   CLOSE MENU AFTER CLICKING A LINK
+========================================= */
 
-const navItems = document.querySelectorAll(".nav-links a");
+const links = document.querySelectorAll(".nav-links a");
 
-navItems.forEach(function(item) {
+links.forEach(function (link) {
 
-    item.addEventListener("click", function() {
+    link.addEventListener("click", function () {
 
-        document
-            .querySelector(".nav-links")
-            .classList.remove("active");
+        navLinks.classList.remove("active");
 
     });
 
 });
 
 
-// ==============================
-// CONTACT FORM
-// ==============================
+/* =========================================
+   CONTACT FORM
+========================================= */
 
 const contactForm = document.getElementById("contactForm");
 
-contactForm.addEventListener("submit", function(event) {
+contactForm.addEventListener("submit", function (event) {
 
     event.preventDefault();
 
     const name = document.getElementById("name").value;
 
     alert(
-        "Thank you, " + name +
-        "! Your message has been received."
+        "Thank you, " +
+        name +
+        "! Your message has been submitted."
     );
 
     contactForm.reset();
